@@ -1,0 +1,265 @@
+  text,label
+  aplikasi sering error saat login,teknis
+aplikasi tidak bisa dibuka di pagi hari,teknis
+server sering down tanpa pemberitahuan,teknis
+fitur pembayaran tidak berfungsi,teknis
+aplikasi crash setelah update terbaru,teknis
+website sangat lambat ketika diakses,teknis
+tidak bisa reset password karena error sistem,teknis
+notifikasi tidak muncul di aplikasi,teknis
+menu utama tidak bisa dibuka,teknis
+aplikasi keluar sendiri saat digunakan,teknis
+fitur pencarian tidak menampilkan hasil,teknis
+aplikasi tidak kompatibel dengan perangkat saya,teknis
+sistem logout otomatis tanpa alasan,teknis
+data tidak tersimpan setelah submit,teknis
+aplikasi freeze saat upload file,teknis
+website tidak bisa diakses dari jaringan tertentu,teknis
+aplikasi gagal memuat halaman dashboard,teknis
+tampilan aplikasi berantakan setelah update,teknis
+fitur chat tidak dapat digunakan,teknis
+aplikasi tidak merespon saat ditekan,teknis
+error muncul ketika melakukan registrasi,teknis
+aplikasi tidak mendukung versi android saya,teknis
+fitur filter tidak berfungsi dengan benar,teknis
+sistem sering timeout,teknis
+aplikasi tidak bisa dibuka setelah instalasi,teknis
+data pengguna hilang setelah login ulang,teknis
+aplikasi tidak bisa digunakan di browser tertentu,teknis
+fitur download tidak berjalan,teknis
+error 500 sering muncul,teknis
+aplikasi gagal sinkronisasi data,teknis
+server tidak stabil di jam sibuk,teknis
+aplikasi tidak menampilkan riwayat data,teknis
+fitur update profil gagal disimpan,teknis
+website tidak responsif di mobile,teknis
+aplikasi force close saat klik menu tertentu,teknis
+fitur upload gambar error,teknis
+aplikasi tidak bisa menerima input,teknis
+halaman loading terlalu lama,teknis
+fitur export data tidak berfungsi,teknis
+aplikasi tidak bisa konek ke server,teknis
+aplikasi menampilkan pesan error terus,teknis
+fitur pembayaran online tidak tersedia,teknis
+aplikasi tidak bisa scan QR,teknis
+fitur verifikasi gagal terus,teknis
+aplikasi sering hang di dashboard,teknis
+website blank putih saat dibuka,teknis
+fitur autocomplete tidak jalan,teknis
+aplikasi tidak bisa login menggunakan email,teknis
+sistem gagal memproses permintaan,teknis
+fitur pencetakan tidak berfungsi,teknis
+aplikasi gagal memuat data pengguna,teknis
+server sering restart sendiri,teknis
+fitur upload dokumen tidak berhasil,teknis
+aplikasi tidak bisa menampilkan grafik,teknis
+website error saat submit form,teknis
+aplikasi tidak menerima notifikasi email,teknis
+fitur login sosial media gagal,teknis
+aplikasi tidak bisa update data,teknis
+server tidak merespon permintaan,teknis
+fitur navigasi tidak bekerja,teknis
+aplikasi stuck di halaman awal,teknis
+website tidak bisa di-scroll,teknis
+fitur pencarian lambat,teknis
+aplikasi gagal memverifikasi akun,teknis
+server overload saat banyak pengguna,teknis
+fitur backup tidak berjalan,teknis
+aplikasi tidak bisa menampilkan detail data,teknis
+error muncul saat klik tombol simpan,teknis
+fitur logout tidak bekerja,teknis
+aplikasi gagal memuat gambar,teknis
+website tidak bisa submit data,teknis
+fitur reminder tidak aktif,teknis
+aplikasi tidak mendukung browser lama,teknis
+sistem error saat load halaman,teknis
+fitur import data gagal,teknis
+aplikasi sering delay,teknis
+website tidak bisa menampilkan konten,teknis
+fitur realtime tidak berfungsi,teknis
+aplikasi gagal membaca input,teknis
+sistem tidak bisa memproses transaksi,teknis
+fitur update gagal,teknis
+aplikasi menampilkan error kode tertentu,teknis
+server tidak dapat dihubungi,teknis
+fitur upload lambat,teknis
+aplikasi tidak bisa dibuka saat jaringan stabil,teknis
+website tidak menampilkan menu,teknis
+fitur filter error,teknis
+aplikasi gagal menyimpan perubahan,teknis
+sistem tidak kompatibel dengan OS saya,teknis
+fitur statistik tidak muncul,teknis
+
+data saya salah tercatat di sistem,administrasi
+tagihan tidak sesuai dengan pemakaian,administrasi
+pembayaran sudah dilakukan tapi belum tercatat,administrasi
+status akun belum aktif,administrasi
+data pribadi tidak bisa diperbarui,administrasi
+kesalahan nama pada akun saya,administrasi
+akun saya terblokir tanpa alasan jelas,administrasi
+saldo tidak bertambah setelah pembayaran,administrasi
+riwayat transaksi tidak muncul,administrasi
+tagihan muncul dua kali,administrasi
+akun belum diverifikasi,administrasi
+kesalahan data alamat,administrasi
+nomor pelanggan tidak terdaftar,administrasi
+pembayaran saya tertunda,administrasi
+status langganan tidak berubah,administrasi
+akun saya dinonaktifkan,administrasi
+data transaksi tidak sesuai,administrasi
+kesalahan input data oleh sistem,administrasi
+akun saya tidak bisa diperpanjang,administrasi
+tagihan muncul padahal sudah bayar,administrasi
+data akun tidak sinkron,administrasi
+status pembayaran masih pending,administrasi
+kesalahan tanggal transaksi,administrasi
+akun tidak bisa diupgrade,administrasi
+kesalahan data pada invoice,administrasi
+pembayaran gagal tapi saldo terpotong,administrasi
+akun saya belum terdaftar padahal sudah daftar,administrasi
+kesalahan perhitungan biaya,administrasi
+data pengguna tidak lengkap,administrasi
+akun saya tidak bisa dihapus,administrasi
+status akun salah,administrasi
+pembayaran dobel tercatat,administrasi
+data transaksi hilang,administrasi
+kesalahan pencatatan pembayaran,administrasi
+akun saya masih trial padahal sudah bayar,administrasi
+kesalahan nomor rekening,administrasi
+akun tidak bisa diakses karena verifikasi,administrasi
+tagihan masih aktif setelah berhenti,administrasi
+data akun tidak valid,administrasi
+pembayaran masuk tapi status belum berubah,administrasi
+kesalahan pencatatan langganan,administrasi
+akun saya terkunci,administrasi
+data pelanggan salah,administrasi
+tagihan muncul tanpa layanan,administrasi
+akun belum bisa digunakan,administrasi
+kesalahan laporan transaksi,administrasi
+pembayaran tidak tercatat di sistem,administrasi
+status akun tidak sesuai,administrasi
+akun saya masih diblokir,administrasi
+data pembayaran tidak lengkap,administrasi
+kesalahan billing,administrasi
+akun tidak bisa login karena status,administrasi
+pembayaran belum diverifikasi,administrasi
+data transaksi tidak akurat,administrasi
+kesalahan pencatatan saldo,administrasi
+akun tidak bisa diaktifkan kembali,administrasi
+tagihan tidak bisa dibatalkan,administrasi
+data akun lama masih muncul,administrasi
+status layanan salah,administrasi
+pembayaran saya belum diproses,administrasi
+kesalahan data sistem administrasi,administrasi
+akun tidak bisa diperbaharui,administrasi
+tagihan muncul padahal tidak menggunakan,administrasi
+data akun saya tidak ditemukan,administrasi
+pembayaran terpotong dua kali,administrasi
+akun saya belum aktif sepenuhnya,administrasi
+kesalahan pencatatan pengguna,administrasi
+status transaksi tidak jelas,administrasi
+akun tidak bisa diverifikasi,administrasi
+pembayaran gagal tercatat berhasil,administrasi
+data akun tidak diperbarui,administrasi
+tagihan muncul mendadak,administrasi
+akun saya masih pending,administrasi
+kesalahan administrasi akun,administrasi
+pembayaran tidak masuk ke saldo,administrasi
+akun belum bisa digunakan setelah daftar,administrasi
+data transaksi tidak sinkron,administrasi
+kesalahan input admin,administrasi
+akun saya tidak bisa diperpanjang,administrasi
+tagihan tidak sesuai paket,administrasi
+data pembayaran tidak muncul,administrasi
+akun masih dinonaktifkan,administrasi
+kesalahan status langganan,administrasi
+pembayaran saya tidak terkonfirmasi,administrasi
+akun tidak bisa diakses,administrasi
+data billing salah,administrasi
+status akun bermasalah,administrasi
+pembayaran belum masuk,administrasi
+akun saya terkendala verifikasi,administrasi
+
+saya ingin bertanya cara menggunakan aplikasi,umum
+aplikasi ini cukup membingungkan bagi pemula,umum
+tolong jelaskan fitur yang tersedia,umum
+saya baru pertama kali menggunakan aplikasi ini,umum
+bagaimana cara mendaftar akun,umum
+saya ingin informasi tentang layanan,umum
+apakah aplikasi ini gratis,umum
+bagaimana cara mengubah data profil,umum
+saya butuh panduan penggunaan,umum
+apakah layanan tersedia 24 jam,umum
+bagaimana cara menghubungi customer service,umum
+saya ingin mengetahui manfaat aplikasi ini,umum
+apakah aplikasi ini aman digunakan,umum
+tolong jelaskan alur penggunaan aplikasi,umum
+bagaimana cara reset password,umum
+saya ingin tahu fitur unggulan aplikasi,umum
+apakah aplikasi ini cocok untuk pemula,umum
+saya ingin tutorial singkat penggunaan,umum
+bagaimana cara keluar dari aplikasi,umum
+saya ingin bertanya tentang kebijakan privasi,umum
+apakah data saya aman di aplikasi ini,umum
+bagaimana cara update aplikasi,umum
+saya ingin tahu cara kerja sistem,umum
+apakah tersedia panduan pengguna,umum
+saya ingin informasi tambahan,umum
+tolong jelaskan menu yang ada,umum
+saya bingung menggunakan fitur tertentu,umum
+apakah aplikasi ini resmi,umum
+saya ingin tahu cara menggunakan fitur pembayaran,umum
+apakah ada versi mobile,umum
+saya ingin bertanya tentang layanan pelanggan,umum
+bagaimana cara menghapus akun,umum
+saya ingin tahu syarat dan ketentuan,umum
+tolong jelaskan cara login,umum
+apakah aplikasi ini mudah digunakan,umum
+saya ingin panduan lengkap,umum
+bagaimana cara mengganti password,umum
+saya ingin informasi umum aplikasi,umum
+tolong bantu saya memahami fitur,umum
+apakah aplikasi ini sering update,umum
+saya ingin tahu kelebihan aplikasi ini,umum
+bagaimana cara menghubungi admin,umum
+saya ingin tahu biaya layanan,umum
+tolong jelaskan fungsi aplikasi,umum
+apakah aplikasi ini aman untuk data pribadi,umum
+saya ingin informasi tentang akun,umum
+bagaimana cara melihat riwayat,umum
+saya ingin tahu cara penggunaan fitur utama,umum
+tolong jelaskan proses pendaftaran,umum
+apakah aplikasi ini mendukung banyak pengguna,umum
+saya ingin tahu cara navigasi aplikasi,umum
+bagaimana cara menggunakan menu dashboard,umum
+saya ingin penjelasan fitur terbaru,umum
+tolong jelaskan cara kerja aplikasi,umum
+apakah aplikasi ini ramah pengguna,umum
+saya ingin tahu informasi sistem,umum
+bagaimana cara mengubah pengaturan,umum
+saya ingin tahu cara update data,umum
+tolong jelaskan langkah-langkah penggunaan,umum
+apakah aplikasi ini mudah dipahami,umum
+saya ingin tahu fungsi setiap menu,umum
+bagaimana cara menggunakan fitur pencarian,umum
+saya ingin informasi dasar aplikasi,umum
+tolong jelaskan penggunaan fitur utama,umum
+apakah aplikasi ini cocok untuk semua umur,umum
+saya ingin tahu cara kerja layanan,umum
+bagaimana cara menggunakan aplikasi secara efektif,umum
+saya ingin panduan untuk pemula,umum
+tolong jelaskan alur sistem,umum
+apakah aplikasi ini user friendly,umum
+saya ingin tahu cara akses fitur tertentu,umum
+bagaimana cara memulai menggunakan aplikasi,umum
+saya ingin informasi tentang menu bantuan,umum
+tolong jelaskan cara menggunakan aplikasi dengan benar,umum
+apakah tersedia dokumentasi pengguna,umum
+saya ingin tahu cara penggunaan umum,umum
+bagaimana cara memahami fitur aplikasi,umum
+saya ingin panduan awal penggunaan,umum
+tolong jelaskan fungsi menu utama,umum
+apakah aplikasi ini mudah dioperasikan,umum
+saya ingin tahu informasi layanan aplikasi,umum
+bagaimana cara menggunakan fitur dasar,umum
+saya ingin penjelasan singkat aplikasi,umum

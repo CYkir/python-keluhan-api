@@ -1,10 +1,18 @@
 from fastapi import FastAPI, UploadFile, File
+from fastapi.middleware.cors import CORSMiddleware
 import pandas as pd
 import joblib
-import json
 import numpy as np
 
 app = FastAPI()
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 # Load model dan vectorizer
 model = joblib.load("model.pkl")
@@ -48,24 +56,26 @@ async def predict_csv(file: UploadFile = File(...)):
     if file.content_type != "text/csv":
         return {"error": "File must be a CSV"}
 
-    # Baca CSV ke DataFrame
     df = pd.read_csv(file.file)
 
     if "review" not in df.columns:
         return {"error": "CSV harus memiliki kolom 'review'"}
 
-    texts = df["review"].tolist()
+    texts = df["review"].astype(str).tolist()
     X = vectorizer.transform(texts)
     preds = model.predict(X)
 
-    summary = {"positif": 0, "negatif": 0, "netral": 0}
-
     results = []
+    summary = {}
+
     for text, label in zip(texts, preds):
         results.append({
             "text": text,
             "sentiment": label
         })
+
+        if label not in summary:
+            summary[label] = 0
         summary[label] += 1
 
     return {
